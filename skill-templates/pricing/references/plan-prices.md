@@ -106,19 +106,19 @@ The organization's tier sets the price where the columns differ. Yearly-only pac
 
 | Package | Kind | Billed | Quant Researcher | Team | Trading Firm | Institution |
 | --- | --- | --- | --- | --- | --- | --- |
-| US Equity Security Master by QuantConnect | Download On Premise | yearly only | $600 | $900 | $1,200 | $1,800 |
-| US Futures Security Master by QuantConnect | Download On Premise | yearly only | $600 | $900 | $1,200 | $1,800 |
-| US ETF Constituents History by QuantConnect | Bulk Downloads | yearly only | $3,600 | $3,960 | $3,960 | $3,960 |
+| US Equity Security Master by QuantConnect | Download On Premise | yearly only | $450 | $675 | $900 | $1,350 |
+| US Futures Security Master by QuantConnect | Download On Premise | yearly only | $450 | $675 | $900 | $1,350 |
+| US ETF Constituents History by QuantConnect | Bulk Downloads | yearly only | $2,700 | $2,970 | $2,970 | $2,970 |
 | US ETF Constituents Updates by QuantConnect | Bulk Updates | yearly only | - | - | - | - |
-| US Equity Coarse Universe History by QuantConnect | Bulk Download | yearly only | $600 | $900 | $1,200 | $1,800 |
+| US Equity Coarse Universe History by QuantConnect | Bulk Download | yearly only | $450 | $675 | $900 | $1,350 |
 | US Equity Coarse Universe Updates by QuantConnect | Bulk Updates | yearly only | $240 | $360 | $600 | $960 |
-| US Equity Option Universe History by QuantConnect | Bulk Download | yearly only | $3,960 | $5,040 | $7,500 | $12,000 |
+| US Equity Option Universe History by QuantConnect | Bulk Download | yearly only | $2,970 | $3,780 | $5,625 | $9,000 |
 | US Equity Option Universe Updates by QuantConnect | Bulk Updates | yearly only | - | - | - | - |
-| US Index Option Universe History by QuantConnect | Bulk Download | yearly only | $1,200 | $1,920 | $2,880 | $3,960 |
+| US Index Option Universe History by QuantConnect | Bulk Download | yearly only | $900 | $1,440 | $2,160 | $2,970 |
 | US Index Option Universe Updates by QuantConnect | Bulk Updates | yearly only | $960 | $1,200 | $1,440 | $1,680 |
 | US Future Universe History by QuantConnect | Bulk Download | yearly only | $1,200 | $1,920 | $2,880 | $3,960 |
 | US Future Universe Updates by QuantConnect | Bulk Updates | yearly only | $960 | $1,200 | $1,440 | $1,680 |
-| US Future Option Universe History by QuantConnect | Bulk Download | yearly only | $1,200 | $1,920 | $2,880 | $3,960 |
+| US Future Option Universe History by QuantConnect | Bulk Download | yearly only | $900 | $1,440 | $2,160 | $2,970 |
 | US Future Option Universe Updates by QuantConnect | Bulk Updates | yearly only | $960 | $1,200 | $1,440 | $1,680 |
 | International Future Universe History by QuantConnect | Bulk Downloads | yearly only | $1,200 | $1,920 | $2,880 | $3,960 |
 | International Future Universe Updates by QuantConnect | Bulk Updates | yearly only | $960 | $1,200 | $1,440 | $1,680 |

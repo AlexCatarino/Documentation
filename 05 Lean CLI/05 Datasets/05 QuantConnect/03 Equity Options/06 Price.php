@@ -62,8 +62,8 @@
         <tr>
             <td>US Equity Security Master</td>
             <td>Download On Premise</td>
-            <td>$600 USD</td>
-            <td>$600 USD/year</td>
+            <td>$450 USD</td>
+            <td>$450 USD/year</td>
         </tr>
         <tr>
             <td>US Equity Option Universe</td>

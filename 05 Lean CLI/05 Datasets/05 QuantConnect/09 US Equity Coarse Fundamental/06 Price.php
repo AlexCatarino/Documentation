@@ -25,8 +25,8 @@
         <tr>
             <td>US Equity Security Master</td>
             <td>Subscription</td>
-            <td>$600</td>
-            <td>$600/year</td>
+            <td>$450</td>
+            <td>$450/year</td>
         </tr>
         <tr>
             <td>US Equity Coarse Universe</td>

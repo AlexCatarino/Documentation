@@ -190,8 +190,8 @@ public class UsEquityOptionsDemoAlgorithm : QCAlgorithm
     <tbody>
         <tr>
             <td>US Equity Security Master</td>
-            <td>$1,200/year</td>
-            <td>$1,200/year</td>
+            <td>$450/year</td>
+            <td>$450/year</td>
         </tr>
         <tr>
             <td>US Equity</td>
